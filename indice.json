@@ -75,6 +75,18 @@
    "archivo": "caldas.bin"
   },
   {
+   "id": "cauca",
+   "nombre": "Cauca",
+   "bytes": 8321948,
+   "sha256": "184b628571388b8d52bb8464c77d77b3c577699c82c12c620747cecabaeda2f0",
+   "fecha": "2026-12-14",
+   "origenX": 76087296,
+   "origenY": 131694592,
+   "ancho": 1671168,
+   "alto": 1867776,
+   "archivo": "cauca.bin"
+  },
+  {
    "id": "cesar",
    "nombre": "Cesar",
    "bytes": 4065216,
