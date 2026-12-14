@@ -15,6 +15,18 @@
    "archivo": "atlantico.bin"
   },
   {
+   "id": "bolivar",
+   "nombre": "Bolívar",
+   "bytes": 12135936,
+   "sha256": "478e36d4d65be26c2b5ac64276ef4d1bbc17b2b8cb771e221f9d4ad0ac5bfef1",
+   "fecha": "2026-12-14",
+   "origenX": 77692928,
+   "origenY": 126058496,
+   "ancho": 1572864,
+   "alto": 2949120,
+   "archivo": "bolivar.bin"
+  },
+  {
    "id": "san-andres",
    "nombre": "San Andrés y Providencia",
    "bytes": 67932,
