@@ -15,6 +15,18 @@
    "archivo": "antioquia.bin"
   },
   {
+   "id": "arauca",
+   "nombre": "Arauca",
+   "bytes": 1596478,
+   "sha256": "923bf15c4e9195a6b2aec5fcc6cd72de8bff98bba40cdac97ebe1984102d0507",
+   "fecha": "2026-12-14",
+   "origenX": 80216064,
+   "origenY": 128843776,
+   "ancho": 2260992,
+   "alto": 917504,
+   "archivo": "arauca.bin"
+  },
+  {
    "id": "atlantico",
    "nombre": "Atlántico",
    "bytes": 1999752,
