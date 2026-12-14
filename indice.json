@@ -1,0 +1,18 @@
+{
+ "v": 1,
+ "credito": "© OpenStreetMap (ODbL)",
+ "mapas": [
+  {
+   "id": "atlantico",
+   "nombre": "Atlántico",
+   "bytes": 1999752,
+   "sha256": "13f0eae74303c91cb69da017012d257e55192907a34f009f06ac80c98849ade5",
+   "fecha": "2026-12-13",
+   "origenX": 78053376,
+   "origenY": 125861888,
+   "ancho": 491520,
+   "alto": 688128,
+   "archivo": "atlantico.bin"
+  }
+ ]
+}
