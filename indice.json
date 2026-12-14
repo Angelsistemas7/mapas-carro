@@ -13,6 +13,18 @@
    "ancho": 491520,
    "alto": 688128,
    "archivo": "atlantico.bin"
+  },
+  {
+   "id": "san-andres",
+   "nombre": "San Andrés y Providencia",
+   "bytes": 67932,
+   "sha256": "05437f948f0be9591c55993f9cbcb08c2f1438a58f65b695ab19cf8d64c83219",
+   "fecha": "2026-12-14",
+   "origenX": 73236480,
+   "origenY": 123961344,
+   "ancho": 360448,
+   "alto": 917504,
+   "archivo": "san-andres.bin"
   }
  ]
 }
