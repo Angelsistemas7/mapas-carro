@@ -351,6 +351,18 @@
    "archivo": "tolima.bin"
   },
   {
+   "id": "vaupes",
+   "nombre": "Vaupés",
+   "bytes": 1200063,
+   "sha256": "9e815f85405cf5209ae55880627fba5fa8fc52b8d530104878334ca86d32352d",
+   "fecha": "2026-12-14",
+   "origenX": 80805888,
+   "origenY": 132710400,
+   "ancho": 1703936,
+   "alto": 2424832,
+   "archivo": "vaupes.bin"
+  },
+  {
    "id": "vichada",
    "nombre": "Vichada",
    "bytes": 3602502,
