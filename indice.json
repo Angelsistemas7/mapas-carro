@@ -49,6 +49,18 @@
    "ancho": 360448,
    "alto": 917504,
    "archivo": "san-andres.bin"
+  },
+  {
+   "id": "sucre",
+   "nombre": "Sucre",
+   "bytes": 3588791,
+   "sha256": "3d176553ccdb4ee9853606f9c1c1b4f6fb8af978c469fc6008e24a15fe8fb5e8",
+   "fecha": "2026-12-14",
+   "origenX": 77725696,
+   "origenY": 126713856,
+   "ancho": 983040,
+   "alto": 1343488,
+   "archivo": "sucre.bin"
   }
  ]
 }
