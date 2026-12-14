@@ -63,6 +63,18 @@
    "archivo": "boyaca.bin"
   },
   {
+   "id": "caldas",
+   "nombre": "Caldas",
+   "bytes": 5456600,
+   "sha256": "5dfaf50ff9a8e8c847b45c0e81107f8f615c68978167fdcf2b4b03b91d4f286f",
+   "fecha": "2026-12-14",
+   "origenX": 77561856,
+   "origenY": 129859584,
+   "ancho": 1048576,
+   "alto": 819200,
+   "archivo": "caldas.bin"
+  },
+  {
    "id": "cesar",
    "nombre": "Cesar",
    "bytes": 4065216,
