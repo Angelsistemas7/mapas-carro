@@ -171,6 +171,18 @@
    "archivo": "cordoba.bin"
   },
   {
+   "id": "guainia",
+   "nombre": "Guainía",
+   "bytes": 2724711,
+   "sha256": "d3dd801ca3ced603bb28c78556722d28face4ca25133d5fd19ee082a90dc14b8",
+   "fecha": "2026-12-14",
+   "origenX": 81297408,
+   "origenY": 131203072,
+   "ancho": 2981888,
+   "alto": 2162688,
+   "archivo": "guainia.bin"
+  },
+  {
    "id": "guaviare",
    "nombre": "Guaviare",
    "bytes": 2280601,
