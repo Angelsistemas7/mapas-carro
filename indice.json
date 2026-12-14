@@ -231,6 +231,18 @@
    "archivo": "norte-de-santander.bin"
   },
   {
+   "id": "putumayo",
+   "nombre": "Putumayo",
+   "bytes": 3347150,
+   "sha256": "0e162d07d104efaaf6f984ba0e85bb021981550d0d7021697b9c8a956325c679",
+   "fecha": "2026-12-14",
+   "origenX": 76644352,
+   "origenY": 133136384,
+   "ancho": 2523136,
+   "alto": 1441792,
+   "archivo": "putumayo.bin"
+  },
+  {
    "id": "quindio",
    "nombre": "Quindío",
    "bytes": 1582641,
