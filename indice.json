@@ -171,6 +171,18 @@
    "archivo": "cordoba.bin"
   },
   {
+   "id": "guaviare",
+   "nombre": "Guaviare",
+   "bytes": 2280601,
+   "sha256": "3c86958e5a4624b16bb3e0245e35eb7628cbb498d0c2f1105d9bc58a31e3373c",
+   "fecha": "2026-12-14",
+   "origenX": 78970880,
+   "origenY": 131989504,
+   "ancho": 3211264,
+   "alto": 1802240,
+   "archivo": "guaviare.bin"
+  },
+  {
    "id": "huila",
    "nombre": "Huila",
    "bytes": 8668242,
