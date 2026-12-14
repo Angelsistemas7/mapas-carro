@@ -337,6 +337,18 @@
    "ancho": 1114112,
    "alto": 1900544,
    "archivo": "tolima.bin"
+  },
+  {
+   "id": "vichada",
+   "nombre": "Vichada",
+   "bytes": 3602502,
+   "sha256": "9972274f0dba6393911177914e2554b919fb9835410753fc6fc8099e33404c59",
+   "fecha": "2026-12-14",
+   "origenX": 81199104,
+   "origenY": 129466368,
+   "ancho": 2785280,
+   "alto": 2785280,
+   "archivo": "vichada.bin"
   }
  ]
 }
