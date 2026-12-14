@@ -99,6 +99,18 @@
    "archivo": "cesar.bin"
   },
   {
+   "id": "choco",
+   "nombre": "Chocó",
+   "bytes": 8795343,
+   "sha256": "c8418fcec586922bf5a56cb5073408f49684d14858d504e3911dc4f7ecb8681b",
+   "fecha": "2026-12-14",
+   "origenX": 76054528,
+   "origenY": 127696896,
+   "ancho": 1507328,
+   "alto": 3637248,
+   "archivo": "choco.bin"
+  },
+  {
    "id": "cundinamarca",
    "nombre": "Cundinamarca",
    "bytes": 12904697,
