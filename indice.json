@@ -123,6 +123,18 @@
    "archivo": "san-andres.bin"
   },
   {
+   "id": "santander",
+   "nombre": "Santander",
+   "bytes": 10514772,
+   "sha256": "a6b9d664257e1318cbc105262ce6be298a8ba8554f5d87f545e90b0671738c21",
+   "fecha": "2026-12-14",
+   "origenX": 78610432,
+   "origenY": 128090112,
+   "ancho": 1605632,
+   "alto": 1900544,
+   "archivo": "santander.bin"
+  },
+  {
    "id": "sucre",
    "nombre": "Sucre",
    "bytes": 3588791,
