@@ -147,6 +147,18 @@
    "archivo": "norte-de-santander.bin"
   },
   {
+   "id": "risaralda",
+   "nombre": "Risaralda",
+   "bytes": 3077825,
+   "sha256": "78d959f8bb2eba4dfcff03ad2275dff68fc016d1038d9e41490a2d08592207bc",
+   "fecha": "2026-12-14",
+   "origenX": 77266944,
+   "origenY": 130088960,
+   "ancho": 753664,
+   "alto": 622592,
+   "archivo": "risaralda.bin"
+  },
+  {
    "id": "san-andres",
    "nombre": "San Andrés y Providencia",
    "bytes": 67932,
