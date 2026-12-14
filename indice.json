@@ -27,6 +27,18 @@
    "archivo": "bolivar.bin"
   },
   {
+   "id": "magdalena",
+   "nombre": "Magdalena",
+   "bytes": 4619610,
+   "sha256": "817ead13309cb7740f9f1df98c05f53f475bcffa0185e69b64d2542088c8af12",
+   "fecha": "2026-12-14",
+   "origenX": 78315520,
+   "origenY": 125698048,
+   "ancho": 1081344,
+   "alto": 1867776,
+   "archivo": "magdalena.bin"
+  },
+  {
    "id": "san-andres",
    "nombre": "San Andrés y Providencia",
    "bytes": 67932,
