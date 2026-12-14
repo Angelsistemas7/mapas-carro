@@ -147,6 +147,18 @@
    "archivo": "magdalena.bin"
   },
   {
+   "id": "meta",
+   "nombre": "Meta",
+   "bytes": 12601032,
+   "sha256": "ddc075506bf847b0ee589ea789b0d012e2d3db56ff02135cd26e0319489c881e",
+   "fecha": "2026-12-14",
+   "origenX": 78315520,
+   "origenY": 130547712,
+   "ancho": 2949120,
+   "alto": 2490368,
+   "archivo": "meta.bin"
+  },
+  {
    "id": "norte-de-santander",
    "nombre": "Norte de Santander",
    "bytes": 7761968,
