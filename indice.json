@@ -27,6 +27,18 @@
    "archivo": "bolivar.bin"
   },
   {
+   "id": "cesar",
+   "nombre": "Cesar",
+   "bytes": 4065216,
+   "sha256": "ec9a435c70cdccd6d18753a77df300be76329d2a3b857cd2896d96c986c618d9",
+   "fecha": "2026-12-14",
+   "origenX": 78905344,
+   "origenY": 126025728,
+   "ancho": 1015808,
+   "alto": 2490368,
+   "archivo": "cesar.bin"
+  },
+  {
    "id": "cordoba",
    "nombre": "Córdoba",
    "bytes": 6920551,
