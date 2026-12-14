@@ -3,6 +3,18 @@
  "credito": "© OpenStreetMap (ODbL)",
  "mapas": [
   {
+   "id": "amazonas",
+   "nombre": "Amazonas",
+   "bytes": 5511921,
+   "sha256": "73aa12feb9b6be0961beb7ef8b20b37e7b9baac44707c9893c786460e387cad4",
+   "fecha": "2026-12-14",
+   "origenX": 78708736,
+   "origenY": 134086656,
+   "ancho": 3768320,
+   "alto": 3309568,
+   "archivo": "amazonas.bin"
+  },
+  {
    "id": "antioquia",
    "nombre": "Antioquia",
    "bytes": 23720334,
