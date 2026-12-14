@@ -205,6 +205,18 @@
    "ancho": 983040,
    "alto": 1343488,
    "archivo": "sucre.bin"
+  },
+  {
+   "id": "tolima",
+   "nombre": "Tolima",
+   "bytes": 9528847,
+   "sha256": "d07eda10c61d99b2bff24b64d83ed12bc0d09cabcf1e81672b9606d140032d2e",
+   "fecha": "2026-12-14",
+   "origenX": 77594624,
+   "origenY": 130220032,
+   "ancho": 1114112,
+   "alto": 1900544,
+   "archivo": "tolima.bin"
   }
  ]
 }
