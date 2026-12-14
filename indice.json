@@ -147,6 +147,18 @@
    "archivo": "norte-de-santander.bin"
   },
   {
+   "id": "quindio",
+   "nombre": "Quindío",
+   "bytes": 1582641,
+   "sha256": "550038f3026b64a6a56808d7e5a25341fbc7e877dabeaaaac5c0fc073a658c88",
+   "fecha": "2026-12-14",
+   "origenX": 77561856,
+   "origenY": 130646016,
+   "ancho": 458752,
+   "alto": 557056,
+   "archivo": "quindio.bin"
+  },
+  {
    "id": "risaralda",
    "nombre": "Risaralda",
    "bytes": 3077825,
