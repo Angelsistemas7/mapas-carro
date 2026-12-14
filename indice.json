@@ -75,6 +75,18 @@
    "archivo": "caldas.bin"
   },
   {
+   "id": "casanare",
+   "nombre": "Casanare",
+   "bytes": 4443795,
+   "sha256": "71f151856b697c45e0aa496d0b7488b3fb955c8fdab2dbf25b8c37b459e51f43",
+   "fecha": "2026-12-14",
+   "origenX": 79691776,
+   "origenY": 129466368,
+   "ancho": 2490368,
+   "alto": 1605632,
+   "archivo": "casanare.bin"
+  },
+  {
    "id": "cauca",
    "nombre": "Cauca",
    "bytes": 8321948,
