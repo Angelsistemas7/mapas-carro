@@ -39,6 +39,18 @@
    "archivo": "cordoba.bin"
   },
   {
+   "id": "la-guajira",
+   "nombre": "La Guajira",
+   "bytes": 3620967,
+   "sha256": "8fe03256b5483ede4150d28d25a2a2812ac68bdadca25ef46a2e0b1c70810556",
+   "fecha": "2026-12-14",
+   "origenX": 79233024,
+   "origenY": 124813312,
+   "ancho": 1998848,
+   "alto": 1638400,
+   "archivo": "la-guajira.bin"
+  },
+  {
    "id": "magdalena",
    "nombre": "Magdalena",
    "bytes": 4619610,
