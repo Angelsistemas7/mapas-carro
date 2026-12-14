@@ -27,6 +27,18 @@
    "archivo": "bolivar.bin"
   },
   {
+   "id": "cordoba",
+   "nombre": "Córdoba",
+   "bytes": 6920551,
+   "sha256": "2e537e603205e1f6fe15a49f01315498cb670c5001a32ec02d680e9a573e214c",
+   "fecha": "2026-12-14",
+   "origenX": 77168640,
+   "origenY": 127107072,
+   "ancho": 1343488,
+   "alto": 1638400,
+   "archivo": "cordoba.bin"
+  },
+  {
    "id": "magdalena",
    "nombre": "Magdalena",
    "bytes": 4619610,
