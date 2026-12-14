@@ -363,6 +363,18 @@
    "archivo": "tolima.bin"
   },
   {
+   "id": "valle-del-cauca",
+   "nombre": "Valle del Cauca",
+   "bytes": 7389543,
+   "sha256": "edb13d22d1d0d2336b94fc6b09cdf3a1afb29e0f573f668a5aad1cf9f8259f79",
+   "fecha": "2026-12-14",
+   "origenX": 76349440,
+   "origenY": 130416640,
+   "ancho": 1441792,
+   "alto": 1540096,
+   "archivo": "valle-del-cauca.bin"
+  },
+  {
    "id": "vaupes",
    "nombre": "Vaupés",
    "bytes": 1200063,
