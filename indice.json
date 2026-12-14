@@ -3,6 +3,18 @@
  "credito": "© OpenStreetMap (ODbL)",
  "mapas": [
   {
+   "id": "antioquia",
+   "nombre": "Antioquia",
+   "bytes": 23720334,
+   "sha256": "3d2cca313d13d593fdf417254cb2a0ae8d52f2ebf99858f4850915e9a9609a19",
+   "fecha": "2026-12-14",
+   "origenX": 76677120,
+   "origenY": 127533056,
+   "ancho": 2490368,
+   "alto": 2654208,
+   "archivo": "antioquia.bin"
+  },
+  {
    "id": "atlantico",
    "nombre": "Atlántico",
    "bytes": 1999752,
