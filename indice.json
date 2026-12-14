@@ -111,6 +111,18 @@
    "archivo": "cordoba.bin"
   },
   {
+   "id": "huila",
+   "nombre": "Huila",
+   "bytes": 8668242,
+   "sha256": "717b964786a8c32e67800ae406d2c12949c5d74c26859b1f680e5e97e5e69626",
+   "fecha": "2026-12-14",
+   "origenX": 77037568,
+   "origenY": 131334144,
+   "ancho": 1671168,
+   "alto": 1736704,
+   "archivo": "huila.bin"
+  },
+  {
    "id": "la-guajira",
    "nombre": "La Guajira",
    "bytes": 3620967,
