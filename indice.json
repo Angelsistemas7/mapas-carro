@@ -51,6 +51,18 @@
    "archivo": "bolivar.bin"
   },
   {
+   "id": "boyaca",
+   "nombre": "Boyacá",
+   "bytes": 16716502,
+   "sha256": "7ac79dfcdff2272b3ac3d99c070549ba6797b368a39d9b9d4bc3b94267e41667",
+   "fecha": "2026-12-14",
+   "origenX": 78512128,
+   "origenY": 128909312,
+   "ancho": 2097152,
+   "alto": 1900544,
+   "archivo": "boyaca.bin"
+  },
+  {
    "id": "cesar",
    "nombre": "Cesar",
    "bytes": 4065216,
