@@ -111,6 +111,18 @@
    "archivo": "magdalena.bin"
   },
   {
+   "id": "norte-de-santander",
+   "nombre": "Norte de Santander",
+   "bytes": 7761968,
+   "sha256": "3cc40b468b247dc1942371d3aa00b22809555a5473f580685d614d969c64212f",
+   "fecha": "2026-12-14",
+   "origenX": 79298560,
+   "origenY": 127238144,
+   "ancho": 1212416,
+   "alto": 1867776,
+   "archivo": "norte-de-santander.bin"
+  },
+  {
    "id": "san-andres",
    "nombre": "San Andrés y Providencia",
    "bytes": 67932,
