@@ -171,6 +171,18 @@
    "archivo": "meta.bin"
   },
   {
+   "id": "narino",
+   "nombre": "Nariño",
+   "bytes": 7466981,
+   "sha256": "b265655abf7cc3dc73a0da719a4b28cc8a7272a7fb3937ae588e222fe6f3963f",
+   "fecha": "2026-12-14",
+   "origenX": 75268096,
+   "origenY": 132186112,
+   "ancho": 1703936,
+   "alto": 1802240,
+   "archivo": "narino.bin"
+  },
+  {
    "id": "norte-de-santander",
    "nombre": "Norte de Santander",
    "bytes": 7761968,
