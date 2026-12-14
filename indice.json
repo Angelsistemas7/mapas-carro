@@ -63,6 +63,18 @@
    "archivo": "cesar.bin"
   },
   {
+   "id": "cundinamarca",
+   "nombre": "Cundinamarca",
+   "bytes": 12904697,
+   "sha256": "2f667b5e654aff760d597aff3fa24ddcf8b24a2792ebee9eee4e95a65de0bd3f",
+   "fecha": "2026-12-14",
+   "origenX": 78315520,
+   "origenY": 129826816,
+   "ancho": 1441792,
+   "alto": 1638400,
+   "archivo": "cundinamarca.bin"
+  },
+  {
    "id": "cordoba",
    "nombre": "Córdoba",
    "bytes": 6920551,
