@@ -15,6 +15,18 @@
    "archivo": "atlantico.bin"
   },
   {
+   "id": "bogota",
+   "nombre": "Bogotá D. C.",
+   "bytes": 4864844,
+   "sha256": "8d82d02e346fec331da0fe45e710704b3e04912ed3c537b9d4152d3907fc884b",
+   "fecha": "2026-12-14",
+   "origenX": 78675968,
+   "origenY": 130580480,
+   "ancho": 425984,
+   "alto": 884736,
+   "archivo": "bogota.bin"
+  },
+  {
    "id": "bolivar",
    "nombre": "Bolívar",
    "bytes": 12135936,
