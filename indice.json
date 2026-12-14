@@ -87,6 +87,18 @@
    "archivo": "caldas.bin"
   },
   {
+   "id": "caqueta",
+   "nombre": "Caquetá",
+   "bytes": 7474166,
+   "sha256": "2f4869c7f1a2b11d4fdc3c7a79dc51f9ed7d74505168d19d9903e500f7a14640",
+   "fecha": "2026-12-14",
+   "origenX": 77266944,
+   "origenY": 131989504,
+   "ancho": 3702784,
+   "alto": 2818048,
+   "archivo": "caqueta.bin"
+  },
+  {
    "id": "casanare",
    "nombre": "Casanare",
    "bytes": 4443795,
